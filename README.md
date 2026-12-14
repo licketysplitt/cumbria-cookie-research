@@ -1,5 +1,7 @@
 # Website Cookie Research for Cumbria
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25191204.svg)](https://doi.org/10.5281/zenodo.25191204) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 This study measures what the websites of 207 prominent organisations based in or operating in Cumbria do with cookies and similar technologies:
 
 - before a visitor makes any choice
