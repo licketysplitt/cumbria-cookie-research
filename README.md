@@ -7,6 +7,10 @@ This study measures what the websites of 207 prominent organisations based in or
 
 Organisations are anonymised. The study reports measurements, not legal judgements.
 
+**Project Lead:** Oliver Warnes
+
+**Organisation:** Web Industry Ltd
+
 ## Pre-registration
 
 The protocol was published on Zenodo before any data was collected under it.
