@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<title>Probe — reads state, plants nothing</title>
+</head>
+<body>
+<p id="out">reading…</p>
+<script>
+  // Read-only. If this page ever writes state it becomes useless as a detector.
+  (async () => {
+    const out = { cookie: "", local: [], session: [], caches: [], sw: 0 };
+    try { out.cookie = document.cookie; } catch (e) {}
+    try { for (let i = 0; i < localStorage.length; i++) out.local.push(localStorage.key(i)); } catch (e) {}
+    try { for (let i = 0; i < sessionStorage.length; i++) out.session.push(sessionStorage.key(i)); } catch (e) {}
+    try { out.caches = await caches.keys(); } catch (e) {}
+    try { out.sw = (await navigator.serviceWorker.getRegistrations()).length; } catch (e) {}
+    window.__probe = out;
+    document.getElementById("out").textContent = JSON.stringify(out);
+  })();
+</script>
+</body>
+</html>

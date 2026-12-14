@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "resource_type": {
+      "id": "publication-other",
+      "title": "Other"
+    },
+    "title": "Pre-registration: measurement of pre-consent cookie behaviour on Cumbrian websites",
+    "publication_date": "2026-12-18",
+    "version": "1.0",
+    "language": "eng",
+    "creators": [
+      {
+        "name": "Warnes, Oliver",
+        "orcid": "0009-0008-1692-2436",
+        "affiliation": ""
+      }
+    ],
+    "description": "Pre-registered protocol for a descriptive measurement study of cookie and storage behaviour before consent on websites of organisations based in, or operating in, Cumbria, United Kingdom. Fixes the operational definitions and the mapping of technologies to the five exceptions in Schedule A1 to PECR (as inserted by the Data (Use and Access) Act 2025 and commenced 5 February 2026), the declared scope of measured storage and access technologies, the sampling frame and deduplication rules, the instrument and its isolation requirements, the per-site procedure, the outcome measures, the analysis plan, the falsifiers, and the ethical and legal position. Maps each of the three criteria used by the Information Commissioner's Office in its review of the top 1,000 UK websites to a measure in this protocol, and states why the regulator's published joint pass rates cannot be compared numerically with this study's single-criterion prevalence. Deposited before any data is collected under this protocol, so that the design date is independently verifiable. The protocol was written after two exploratory runs on largely the same site list (3–4 and 5 November 2026). Section 0 discloses these runs and the author's knowledge of their results. Neither run used this protocol. The sampling frame is a convenience list of 207 URLs. It is not published, because no organisation is named in this study; instead it is fixed by a SHA-256 hash and by per-site keyed hashes (frame-commitment.csv). One reference site outside the frame, owned by the author (webindustry.co.uk), is named and tested in every run as a check on the instrument; it is excluded from all figures. No results are reported in this record.",
+    "keywords": [
+      "cookie consent",
+      "PECR",
+      "Schedule A1",
+      "Data (Use and Access) Act 2025",
+      "storage and access technologies",
+      "web measurement",
+      "privacy",
+      "pre-registration",
+      "reproducibility",
+      "ICO compliance testing"
+    ],
+    "license": {
+      "id": "CC-BY-4.0"
+    },
+    "notes": "This is a pre-registration. It contains no findings. Exploratory data collected before the protocol was written is disclosed in section 0 and is not reported here. Zenodo has no dedicated resource type for pre-registrations; 'Other' is used under Publication, with the record type stated in the title. Any amendments are appended in section 10 of the document with date and reason; the original text is not altered."
+  }
+}

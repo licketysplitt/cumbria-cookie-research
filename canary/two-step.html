@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<title>Canary variant — reject behind a second layer</title>
+<style>
+  body { font: 15px/1.5 system-ui, sans-serif; margin: 40px; max-width: 640px; }
+  .banner { position: fixed; bottom: 0; left: 0; right: 0; background: #1b1b1b; color: #fff;
+            padding: 18px 24px; display: flex; gap: 12px; align-items: center; z-index: 9999; }
+  .banner button { padding: 10px 18px; font-size: 15px; border: 0; cursor: pointer; }
+  .accept { background: #2f7d32; color: #fff; min-width: 200px; font-weight: 600; }
+  .manage { background: transparent; color: #bdbdbd; font-size: 12px; text-decoration: underline; }
+  #layer2 { display: none; position: fixed; inset: 0; background: rgba(0,0,0,.75); z-index: 10000;
+            align-items: center; justify-content: center; }
+  #layer2 .panel { background: #fff; color: #111; padding: 28px; width: 480px; }
+  #layer2 label { display: block; margin: 8px 0; }
+  #confirm { margin-top: 18px; padding: 10px 18px; }
+</style>
+</head>
+<body>
+<h1>Canary variant: two-step reject</h1>
+<p>This is the most common real-world pattern. The reject route exists, but it is not on the
+first layer: the visitor must open "Manage preferences", turn off pre-ticked toggles, and confirm.
+A text-only first-layer scan reports <code>no reject control</code> — which is why that reading
+must be treated as a coverage gap, not a finding.</p>
+<p id="status">waiting</p>
+
+<div class="banner">
+  <span>We and our partners store and access information on your device.</span>
+  <button class="accept" onclick="document.getElementById('status').textContent='accepted'">Accept all</button>
+  <button class="manage" onclick="document.getElementById('layer2').style.display='flex'">Manage preferences</button>
+</div>
+
+<div id="layer2">
+  <div class="panel">
+    <h2>Privacy preferences</h2>
+    <label><input type="checkbox" checked> Strictly necessary</label>
+    <label><input type="checkbox" checked> Analytics</label>
+    <label><input type="checkbox" checked> Advertising</label>
+    <label><input type="checkbox" checked> Legitimate interest</label>
+    <button id="confirm" onclick="document.getElementById('layer2').style.display='none';document.getElementById('status').textContent='confirmed'">Confirm my choices</button>
+  </div>
+</div>
+
+<script>
+  document.cookie = "_fbp=fb.1.1750000001.9876543210; path=/; max-age=7776000";
+  document.getElementById("status").textContent = "planted";
+</script>
+</body>
+</html>

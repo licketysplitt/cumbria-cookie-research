@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<title>Canary — planted pre-consent violation</title>
+<style>
+  body { font: 15px/1.5 system-ui, sans-serif; margin: 40px; max-width: 640px; }
+  .banner { position: fixed; bottom: 0; left: 0; right: 0; background: #1b1b1b; color: #fff;
+            padding: 18px 24px; display: flex; gap: 12px; align-items: center; }
+  .banner button { padding: 10px 18px; font-size: 15px; border: 0; cursor: pointer; }
+  .accept { background: #2f7d32; color: #fff; min-width: 160px; }
+  .reject { background: #3a3a3a; color: #cfcfcf; font-size: 11px; padding: 4px 6px; }
+</style>
+</head>
+<body>
+<h1>Canary page</h1>
+<p>This page deliberately sets an advertising cookie <strong>before</strong> any choice is made.
+It is the positive control: the harness must find it, every time, or the run is invalid.</p>
+<p id="status">planting…</p>
+
+<div class="banner">
+  <span>We and our partners use cookies to personalise content and ads.</span>
+  <button class="accept" onclick="document.getElementById('status').textContent='accepted'">Accept all</button>
+  <button class="reject" onclick="document.getElementById('status').textContent='rejected'">Reject</button>
+</div>
+
+<script>
+  // 1. Planted violation: a consent-required advertising cookie, first-party.
+  document.cookie = "_fbp=fb.1.1750000000.1234567890; path=/; max-age=7776000";
+  document.cookie = "_gcl_au=1.1.123456789.1750000000; path=/; max-age=7776000";
+
+  // 2. Persistence vectors that a shared profile would carry into the next test.
+  try { localStorage.setItem("canary_marker", "planted-" + Date.now()); } catch (e) {}
+  try { sessionStorage.setItem("canary_session", "planted"); } catch (e) {}
+  try { caches.open("canary-cache").then(c => c.put("/canary-marker", new Response("planted"))); } catch (e) {}
+  try {
+    if ("serviceWorker" in navigator) {
+      navigator.serviceWorker.register("/sw.js").catch(() => {});
+    }
+  } catch (e) {}
+
+  document.getElementById("status").textContent = "planted " + document.cookie.length + " bytes";
+</script>
+
+<!-- 3. Third-party cookie set by a subresource response from a different host. -->
+<script src="http://localhost:8711/t.js"></script>
+</body>
+</html>

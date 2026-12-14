@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<title>Control — no violation</title>
+<style>body { font: 15px/1.5 system-ui, sans-serif; margin: 40px; max-width: 640px; }</style>
+</head>
+<body>
+<h1>Control page</h1>
+<p>This page sets one strictly necessary session cookie and nothing else.
+It is the negative control: the harness must report zero consent-required cookies.
+If it reports any, the classifier is producing false positives and every positive
+finding in the run is suspect.</p>
+<p id="status">…</p>
+<script>
+  document.cookie = "sessionid=ctrl-abc123; path=/";
+  document.getElementById("status").textContent = "session cookie set only";
+</script>
+</body>
+</html>

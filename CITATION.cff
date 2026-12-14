@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+message: >-
+  If you use this work, please cite the pre-registration using the concept DOI
+  below, which covers all versions. When citing the registration date of the
+  protocol, cite the version DOI 10.5281/zenodo.25191205 (version 1.0,
+  published 2026-12-14).
+title: "Website Cookie Research for Cumbria: measurement harness"
+type: software
+version: 0.1.0
+license: MIT
+repository-code: "https://github.com/licketysplitt/cumbria-cookie-research"
+authors:
+  - family-names: Warnes
+    given-names: Oliver
+    orcid: "https://orcid.org/0009-0008-1692-2436"
+    affiliation: Web Industry Ltd
+keywords:
+  - cookie consent
+  - PECR
+  - web measurement
+  - privacy
+  - pre-registration
+preferred-citation:
+  type: generic
+  title: "Pre-registration: measurement of pre-consent cookie behaviour on Cumbrian websites"
+  authors:
+    - family-names: Warnes
+      given-names: Oliver
+      orcid: "https://orcid.org/0009-0008-1692-2436"
+  publisher:
+    name: Zenodo
+  year: 2026
+  doi: 10.5281/zenodo.25191204
+  url: "https://doi.org/10.5281/zenodo.25191204"
+  identifiers:
+    - type: doi
+      value: 10.5281/zenodo.25191204
+      description: Concept DOI, covering all versions. Use for general citation.
+    - type: doi
+      value: 10.5281/zenodo.25191205
+      description: Version 1.0, published 2026-12-14. Use when citing the registration date.

@@ -1,0 +1,9 @@
+# Never publish: the anonymised site list, its key, and any real site lists
+private/
+sites.csv
+runs/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
