@@ -7,9 +7,27 @@ This study measures what the websites of 207 prominent organisations based in or
 
 Organisations are anonymised. The study reports measurements, not legal judgements.
 
-**Project Lead:** Oliver Warnes
+## Project Lead
 
-**Organisation:** Web Industry Ltd
+| Field | Detail |
+|---|---|
+| Name | Oliver Michael Warnes |
+| Role | Project Lead; founder of Web Industry Ltd |
+| Based in | Carlisle, Cumbria, United Kingdom |
+| ORCID | [0009-0008-1692-2436](https://orcid.org/0009-0008-1692-2436) |
+| Companies House | [Officer appointments](https://find-and-update.company-information.service.gov.uk/officers/C3vFbhDx-FOtnrgXRbiud69UGfg/appointments) |
+| Website | [oliverwarnes.co.uk](https://oliverwarnes.co.uk) |
+
+## Organisation
+
+| Field | Detail |
+|---|---|
+| Name | Web Industry Ltd |
+| Company number | [05666460](https://find-and-update.company-information.service.gov.uk/company/05666460) (Companies House) |
+| Incorporated | 5 January 2006 |
+| Registered office | Arkle House, 31 Lonsdale Street, Carlisle, CA1 1BJ, United Kingdom |
+| Telephone | +44 1228 587045 |
+| Website | [webindustry.co.uk](https://webindustry.co.uk) |
 
 ## Pre-registration
 
